@@ -1,0 +1,7 @@
+place,iata,transit_visa_needed,condition,official_source,official_url,last_checked
+Hong Kong,HKG,yes,Applies even if you never leave the airside. Diplomatic and official passports are exempt.,Hong Kong Immigration Department,https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html,2026-12-24
+Singapore,SIN,no,"Only if you do not clear arrival immigration, for example to collect bags or a boarding pass.",Singapore Immigration and Checkpoints Authority,https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/transit-through-singapore,2026-12-24
+Doha,DOH,no,Only if you do not leave the airport.,Hamad International Airport,https://dohahamadairport.com/airport-guide/at-the-airport/transfers,2026-12-24
+Bangkok,BKK,no,"Less than 12 hours, inside the transit area.","Royal Thai Embassy, Washington",https://washingtondc.thaiembassy.org/en/page/transit-visa,2026-12-24
+Mainland China,CAN; KMG,no,"24 hours at most, inside the restricted area, with a confirmed onward seat.",China National Immigration Administration,https://en.nia.gov.cn/n147418/n147463/c183412/content.html,2026-12-24
+Kuala Lumpur,KUL,unconfirmed,No current official page found that settles it. Ask the airline or the Malaysian High Commission in Dhaka.,,,2026-12-20
